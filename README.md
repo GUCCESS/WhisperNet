@@ -1,8 +1,9 @@
-## WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration
+# WhisperNet (CVPR26)
+WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration
 
 ![WhisperNet_Overview](https://github.com/GUCCESS/WhisperNet/blob/main/image.png)
 
-> [**WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration**]([https://arxiv.org/abs/2603.01708),  
+> [**WhisperNet: A Scalable Solution for Bandwidth-Efficient Collaboration**](https://arxiv.org/abs/2603.01708),  
 
 > Gong Chen¹, Chackun Zhang²*, Xinyan Zhao²  
 
